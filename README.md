@@ -2,7 +2,7 @@
 
 A personal, responsive archive of my 2026 developer journey: learning milestones, projects, an adversarial machine-learning experiment, lessons, and goals for 2027.
 
-**Live site:** _Add the GitHub Pages URL after deployment._
+**Live site:** https://kapilesh-t.github.io/2026-developer-archive/
 
 ## Built with
 

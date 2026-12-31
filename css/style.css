@@ -5,3 +5,10 @@
 .metric-foot,.hero-bottomline{flex-wrap:wrap}
 @media(max-width:620px){html{scroll-padding-top:120px}.site-header{height:auto;flex-wrap:wrap;padding:12px 20px 0}.main-nav{display:flex;order:3;width:100%;justify-content:space-between;gap:8px}.main-nav a{padding:11px 0;font-size:12px}.lesson-grid{grid-template-columns:1fr}.hero-bottomline{gap:10px}}
 @media(min-width:621px){.main-nav{display:flex}}
+
+/* Improve small-print readability across desktop and mobile. */
+:root{--faint:#a0aa9b}
+.eyebrow,.aside-label,.aside-index,.hero-coordinate,.hero-bottomline,.timeline-date,.tag,.project-tags span,.project-topline,.small-note,.terminal-window,.visual-caption,.metric-label,.metric-foot,.footer-inner p,.footer-inner>a:last-child,.footer-bottom{font-size:12px}
+.timeline-content p{font-size:14px}
+.project-info p,.project-link,.project-stats span,.lesson-grid p,.goal-list small{font-size:13px}
+@media(max-width:620px){.hero-bottomline,.metric-foot,.footer-bottom{font-size:11px}.timeline-date,.tag,.project-tags span,.project-topline,.small-note,.metric-label{font-size:11px}}

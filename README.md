@@ -55,6 +55,8 @@ Then visit `http://localhost:8000`.
 
 - [JAX Model Inference & Robustness](https://github.com/Kapilesh-T/jax-model-inference-benchmark)
 - [Linux Projects](https://github.com/Kapilesh-T/Linux-Projects)
+- [Main portfolio](https://kapilesh-t.github.io/Kapilesh-T/)
+- [Live 2026 archive](https://kapilesh-t.github.io/2026-developer-archive/)
 
 The JAX experiment records 93.89% clean accuracy and 5.22% accuracy under the tested PGD configuration (epsilon 0.20), across five experimental seeds. Accuracies are means over seeds 42–46 for a small classifier on scikit-learn’s 8×8 digits. All 73 tests passed at commit `75f7a00` (31 December 2026). These values describe this specific experiment and configuration; they are not general claims about model robustness.
 

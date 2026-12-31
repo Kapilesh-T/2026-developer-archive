@@ -1,13 +1,4 @@
-// The archive is intentionally dependency-free.
-// Smooth scrolling is handled by CSS; this script adds a small year marker
-// and keeps external links safe and explicit.
-document.documentElement.classList.add("js-enabled");
-
-const yearLabel = document.querySelector(".wordmark-year");
-if (yearLabel) {
-  yearLabel.setAttribute("aria-label", "Archive year 2026");
-}
-
+// Highlights the navigation link for the section being read.
 // Add a subtle active state to the section navigation as the reader scrolls.
 const navLinks = [...document.querySelectorAll('.main-nav a')];
 const sections = navLinks
@@ -25,6 +16,5 @@ if ("IntersectionObserver" in window && navLinks.length && sections.length) {
       });
     });
   }, { rootMargin: "-35% 0px -55% 0px" });
-
   sections.forEach(section => observer.observe(section));
 }

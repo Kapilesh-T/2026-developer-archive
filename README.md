@@ -49,7 +49,7 @@ Then visit `http://localhost:8000`.
 3. Under **Build and deployment**, choose **Deploy from a branch**.
 4. Select the `main` branch and `/(root)` folder.
 5. Save and wait for GitHub Pages to publish the site.
-6. Add the resulting public URL to the **Live site** line above.
+6. Confirm that the published URL matches the **Live site** link above.
 
 ## Featured work
 

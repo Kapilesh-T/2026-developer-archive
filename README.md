@@ -60,7 +60,15 @@ Then visit `http://localhost:8000`.
 
 The JAX experiment records 93.89% mean clean accuracy and 5.22% mean accuracy under the tested PGD configuration (epsilon 0.20), across five experimental seeds. At epsilon 0.10, mean PGD accuracy is 60.00%. The results are means over seeds 42–46 for a small classifier on scikit-learn’s 8×8 digits. The recorded experiment environment used JAX 0.12.1 and NumPy 2.5.5; the current project dependency pin may be newer. These values describe this specific experiment and configuration; they are not general claims about model robustness. See [the full robustness report](https://github.com/Kapilesh-T/jax-model-inference-benchmark/blob/main/docs/ROBUSTNESS.md) for the full table, threat model and limitations.
 
-## AI assistance and attribution\n\nAI tools assisted parts of the development, review, debugging and documentation workflow. The project owner is responsible for reviewing the implementation, running and interpreting the experiments, and verifying the published claims. The JAX experiment is educational and uses established attack methods; it does not claim a novel attack or defense.\n\n## Accuracy and attribution
+## AI assistance and attribution
+
+AI tools assisted parts of the development, review, debugging and documentation workflow. The project owner is responsible for reviewing the implementation, running and interpreting the experiments, and verifying the published claims. The JAX experiment is educational and uses established attack methods; it does not claim a novel attack or defense.
+
+## What broke and what I changed
+
+During the responsive-layout review, the hero section became cramped and its content overlapped at several tablet and mobile viewport widths. The original two-column layout was not adapting cleanly to narrower screens. I changed the responsive breakpoint so the hero stacks into one column and adjusted the aside spacing and height. This was a useful reminder that a layout that looks correct on a desktop is not automatically usable on a phone. The CSS change is in the responsive rules; it still needs a final check on real devices and across browsers.
+
+## Accuracy and attribution
 
 This archive is a personal record. Milestone dates are kept broad where exact dates have not been verified. Course completions and learning pathways are described as learning achievements, not professional certifications. Project links point to their original repositories.
 

@@ -12,3 +12,22 @@
 .timeline-content p{font-size:14px}
 .project-info p,.project-link,.project-stats span,.lesson-grid p,.goal-list small{font-size:13px}
 @media(max-width:620px){.hero-bottomline,.metric-foot,.footer-bottom{font-size:11px}.timeline-date,.tag,.project-tags span,.project-topline,.small-note,.metric-label{font-size:11px}}
+
+
+/* Contest review: prevent the tablet breakpoint from forcing a cramped two-column hero. */
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; }
+  .hero-aside { height: auto; min-height: 280px; padding: 32px 0 60px; }
+}
+
+/* Improve the contrast of the terminal window label. */
+.terminal-bar span { color: #8b9784; }
+.project-arrow::before { content: "↗"; }
+
+.results-table-wrap { overflow-x: auto; margin: 24px 0; border: 1px solid var(--line); }
+.results-table { width: 100%; border-collapse: collapse; font-size: 12px; font-variant-numeric: tabular-nums; }
+.results-table caption { text-align: left; padding: 12px; color: var(--muted); font-size: 11px; }
+.results-table th, .results-table td { padding: 11px 13px; text-align: left; border-top: 1px solid var(--line); white-space: nowrap; }
+.results-table th { color: var(--green); font: 10px var(--mono); letter-spacing: .08em; }
+.results-table td { color: var(--muted); }
+.results-table td:first-child { color: var(--text); font-family: var(--mono); }

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">2026 Developer Archive</title>
+<desc id="desc">Minimal dark green and charcoal cover for a developer learning archive, featuring a terminal-inspired grid and the words Learning, Building, Testing AI.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101713"/><stop offset="1" stop-color="#202b24"/></linearGradient>
+  <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#b4c7b4" stroke-opacity=".07" stroke-width="1"/></pattern>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#a9d39a"/><stop offset="1" stop-color="#d1e4a9"/></linearGradient>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#grid)"/>
+<rect x="112" y="112" width="1376" height="676" rx="28" fill="#151e18" stroke="#71836e" stroke-opacity=".45"/>
+<circle cx="160" cy="160" r="8" fill="#9cc58c"/><circle cx="190" cy="160" r="8" fill="#8a9b7e"/><circle cx="220" cy="160" r="8" fill="#68796a"/>
+<text x="160" y="260" fill="#a9c49e" font-family="monospace" font-size="24" letter-spacing="6">PERSONAL DEVELOPER ARCHIVE / 2026</text>
+<text x="154" y="420" fill="#f0f3ed" font-family="Arial, Helvetica, sans-serif" font-size="104" font-weight="700">Learning.</text>
+<text x="154" y="535" fill="url(#accent)" font-family="Arial, Helvetica, sans-serif" font-size="104" font-weight="700">Building.</text>
+<text x="154" y="650" fill="#f0f3ed" font-family="Arial, Helvetica, sans-serif" font-size="104" font-weight="700">Testing AI.</text>
+<text x="1190" y="705" fill="#9eae9a" font-family="monospace" font-size="20" text-anchor="end">KAPILESH T / 2026 → 2027</text>
+<path d="M1180 300h170m-85-85v170" stroke="#9ec68f" stroke-opacity=".5" stroke-width="2"/>
+<circle cx="1265" cy="300" r="94" fill="none" stroke="#9ec68f" stroke-opacity=".18" stroke-width="2"/>
+</svg>

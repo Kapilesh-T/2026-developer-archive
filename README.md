@@ -2,6 +2,8 @@
 
 A personal, responsive archive of my 2026 developer journey: learning milestones, projects, an adversarial machine-learning experiment, lessons, and goals for 2027.
 
+![2026 Developer Archive cover](assets/2026-archive-cover.svg)
+
 **Live site:** https://kapilesh-t.github.io/2026-developer-archive/
 
 ## Built with

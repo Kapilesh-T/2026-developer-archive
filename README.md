@@ -1,6 +1,6 @@
 # 2026 Developer Archive — Kapilesh
 
-A personal, responsive archive of my 2026 developer journey: learning milestones, projects, an adversarial machine-learning experiment, lessons, and goals for 2027.
+This site records what I studied and built during 2026, including project work, an adversarial machine-learning experiment, lessons from debugging and goals for 2027.
 
 ![2026 Developer Archive cover](assets/2026-archive-cover.svg)
 
@@ -72,7 +72,7 @@ During the responsive-layout review, the hero section became cramped and its con
 
 ## Accuracy and attribution
 
-This archive is a personal record. Milestone dates are kept broad where exact dates have not been verified. Course completions and learning pathways are described as learning achievements, not professional certifications. Project links point to their original repositories.
+This is a personal learning record. I use broad dates when I have not verified the exact day. Courses and learning pathways are listed as learning achievements, not professional certifications. Each project links to its source repository.
 
 ## License
 
